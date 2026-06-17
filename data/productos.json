@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "nombre": "AMD RX 6700 XT",
+    "precio": 450000,
+    "img": "img/6700XT.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "AMD RX 7800 XT",
+    "precio": 750000,
+    "img": "img/7800XT.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "AMD RX 9070 XT",
+    "precio": 1100000,
+    "img": "img/9070XT.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "NVIDIA GeForce RTX 3070",
+    "precio": 525000,
+    "img": "img/3070.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "NVIDIA GeForce RTX 4080",
+    "precio": 1500000,
+    "img": "img/4080.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "NVIDIA GeForce RTX 5090",
+    "precio": 3000000,
+    "img": "img/5090.jpg"
+  }
+]

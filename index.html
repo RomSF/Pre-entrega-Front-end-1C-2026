@@ -23,6 +23,11 @@
         <ul>
           <li><a href="./index.html">Inicio</a></li>
           <li><a href="./pages/contacto.html">Contacto</a></li>
+          <li>
+            <a href="./pages/carrito.html" class="carrito-icono"
+              <span id="contador-carrito">0</span>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
@@ -35,68 +40,8 @@
 
       <section>
         <h2 class="titulo-productos">Nuestros productos</h2>
-        <div class="contenedor-tarjetas">
-          <article class="card text-dark">
-            <img src="./img/6700XT.jpg" alt="imagen RX 6700 XT" />
-            <h3>AMD RX 6700 XT</h3>
-            <p>Tarjeta gráfica de 12GB GDDR6 basada en arquitectura RDNA 2</p>
-            <p>$450.000</p>
-            <button class="btn bg-secondary text-dark">
-                Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card text-dark">
-            <img src="./img/7800XT.jpg" alt=" imagen 7800 XT"/>
-              <h3>AMD RX 7800 XT</h3>
-              <p>Tarjeta gráfica de 16GB GDDR6 basada en arquitectura RDNA 3</p>
-              <p>$750.000</p>
-              <button class="btn bg-secondary text-dark">
-                Agregar al carrito
-              </button>  
-          </article>
-
-          <article class="card text-dark">
-            <img src="./img/9070XT.jpg" alt=" imagen 9070 XT" />
-            <h3>AMD RX 9070 XT</h3>
-            <p>Tarjeta gráfica de 16GB GDDR6 basada en arquitectura RDNA 4</p>
-            <p>$1.100.000</p>
-            <button class="btn bg-secondary text-dark">
-              Agregar al carrito
-            </button>
-          </article>
-
-          <article class="card text-dark">
-            <img src="./img/3070.jpg" alt=" imagen 3070" />
-              <h3>NVIDIA GeForce RTX 3070</h3>
-              <p>Tarjeta gráfica de 8GB GDDR6 con arquitectura Ampere</p>
-              <p>$525.000</p>
-              <button class="btn bg-secondary text-dark">
-                Agregar al carrito
-              </button>
-          </article>
-
-          <article class="card text-dark">
-            <img src="./img/4080.jpg" alt=" imagen 4080" />
-              <h3>NVIDIA GeForce RTX 4080</h3>
-              <p>
-                Tarjeta gráfica de 16GB GDDR6X con arquitectura Ada Lovelace
-              </p>
-              <p>$1.500.000</p>
-              <button class="btn bg-secondary text-dark">
-                Agregar al carrito
-              </button>
-          </article>
-
-          <article class="card text-dark">
-            <img src="./img/5090.jpg" alt=" imagen RTX4080" />
-              <h3>NVIDIA GeForce RTX 5090</h3>
-              <p>Tarjeta gráfica de 32GB GDDR7 con arquitectura Blackwell</p>
-              <p>$3.000.000</p>
-              <button class="btn bg-secondary text-dark">
-                Agregar al carrito
-              </button>
-          </article>
+        <div id="contenedor-tarjetas" class="contenedor-tarjetas">
+          
       </section>
     </main>
 
@@ -109,5 +54,6 @@
         </ul>
       </nav>
     </footer>
+    <script src="./js/index.js" type="module"></script>
   </body>
 </html>
